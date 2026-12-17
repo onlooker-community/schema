@@ -1,5 +1,8 @@
 # @onlooker-community/schema
 
+> [!IMPORTANT]
+> **This repository has moved.** The schema now lives at [`packages/schema` in onlooker-community/onlooker](https://github.com/onlooker-community/onlooker/tree/main/packages/schema), with its full history. The npm package name and `schema.onlooker.dev` are unchanged, and new versions are published from there (tagged `schema-v*`). Nothing publishes or deploys from this repository. It stays up for its pull requests and its `v*` tags; open new issues and pull requests in onlooker.
+
 Canonical event schema for the Onlooker ecosystem. Every plugin, adapter, and the daemon itself depends on this package to agree on the shape of telemetry.
 
 ## Install
